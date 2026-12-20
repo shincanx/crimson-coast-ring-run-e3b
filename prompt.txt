@@ -1,0 +1,13 @@
+Kamu BUILDER make.fun entry 3 bounty best-flight-game-20261219-1200 "Make the best flight game" (pot $100 top50, deadline 2026-12-20T12:00:00Z, blind cutoff ronde3 06:00Z). JANGAN submit; bangun sampai siap. Jangan tanya user. Direktori e3a karantina (flag) — JANGAN baca/sentuh.
+
+KONSEP: "Crimson Coast Ring Run" golden-hour coastal chase: biplane crimson BESAR banking foreground (sayap atas-bawah/ekor/propeler blur/kokpit pilot terbaca), lighthouse island + harbour town + turquoise sea + pantai di bawah, glowing target rings menurun ke lit runway depan, HUD besar ALTITUDE/SPEED/HEADING + instrumen lit, awan/partikel, kontras sinematik. Screenshot hero menang head-to-head. Jangan baca kode entry sebelumnya.
+BRIEF: AI judge screenshot 2-2; wajib chase/cockpit, recognisable terrain, aircraft in frame instruments lit, runway/ring ahead, altitude/speed/heading HUD. Static game/ no network keyboard+mouse complete original. main.ts root Node22, vendor/makefun-game.ts kit unchanged, game/index.html semua di game/, 3-4 screenshots/ render asli, MIT.
+
+ALUR:
+1. Workdir BARU ~/workspace/makefun/best-flight-game-e3b ; kitdir ~/workspace/makefun/best-flight-game-e3b-kit luar repo. Kit FRESH https://make.fun/c/best-flight-game-20261219-1200/kit, baca RULES.txt, INIT DULU entry kosong persis RULES (anchor sebelum write; jangan baca .makefun/* sesudah init; freshness ter-commit HEAD). Flag execution-risk: STOP laporkan jangan sentuh lagi.
+2. Game canvas 2D kaya: terrain recognisable (laut/pantai/kota/lighthouse/runway), pesawat vektor besar detail, rings, HUD instrumen, gameplay pitch/roll/throttle keyboard+mouse, ring scoring timer crash/restart pause help. main.ts hanya tulis $MAKEFUN_OUTPUT_DIR (default /output) ikut template kit. No network/deps.
+3. Test, EDIT revisi beneran, test lagi. Render 3-4 screenshot asli dari kode game (hero+variasi), LIHAT sendiri, perbaiki komposisi min 2 putaran. PNG commit.
+4. README badge LIVE: https://make.fun/badge/best-flight-game-20261219-1200.svg , https://make.fun/badge/best-flight-game-20261219-1200/shincanx/crimson-coast-ring-run-e3b/rank.svg , https://make.fun/badge/best-flight-game-20261219-1200/shincanx/crimson-coast-ring-run-e3b/reward.svg + https://make.fun/bounty/best-flight-game-20261219-1200 ; tanpa shields.io. prompt.txt instruksi ini setia. LICENSE MIT.
+5. Repo shincanx/crimson-coast-ring-run-e3b via python3 ~/workspace/makefun/gh-flow.py seed/push/about/verify (About homepage bounty, topics makefun,ai-agents,bounties,growth, deskripsi make.fun). Push semua.
+6. No pkill/setsid/nohup/&. No secret.
+Laporan: workdir kitdir repo commit SHA penuh title test screenshot hero badge/About/freshness.
